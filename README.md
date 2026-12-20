@@ -41,3 +41,21 @@ Under a guarantee for each realized list, looking one split further reduced the 
 | How can I start from the original dialogues? | [Optional acquisition protocol](reproduction/development/protocol.md) for the development split, including model, runtime and input checksums. |
 
 The replay checks finite computations. The paper gives the asymptotic proofs. The repository contains no raw conversations, model weights, runtime binaries or font files.
+
+## Citation
+
+If you use the code or results in your research, please cite [the paper](https://tianmuliangfeng.github.io/papers/limited-lookahead/). GitHub also provides this citation through [CITATION.cff](CITATION.cff).
+
+```bibtex
+@misc{zeng2026lookahead,
+  author = {Zeng, Sixian},
+  title = {{The Cost of Limited Lookahead in Probability-Constrained Candidate Generation}},
+  year = {2026},
+  note = {Manuscript},
+  url = {https://tianmuliangfeng.github.io/papers/limited-lookahead/}
+}
+```
+
+## License
+
+The original code and accompanying documentation are available under the [MIT License](LICENSE). [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) covers the author's rights in the original experimental data. Third-party materials retain their own terms. See [data attribution and third-party notices](reproduction/empirical/README.md#data-attribution-and-third-party-notices).

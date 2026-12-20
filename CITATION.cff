@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or the experimental results in your research, please cite the paper below."
+type: software
+title: "limited-lookahead"
+authors:
+  - family-names: Zeng
+    given-names: Sixian
+repository-code: "https://github.com/tianmuliangfeng/limited-lookahead"
+license: MIT
+preferred-citation:
+  type: generic
+  title: "The Cost of Limited Lookahead in Probability-Constrained Candidate Generation"
+  authors:
+    - family-names: Zeng
+      given-names: Sixian
+  year: 2026
+  notes: "Manuscript"
+  url: "https://tianmuliangfeng.github.io/papers/limited-lookahead/"

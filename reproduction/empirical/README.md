@@ -36,6 +36,18 @@ python -B paired.py fresh-results --dev
 * The inventory histogram in `replay.py` counts distinct database rows grouped by hotel type, price and area. It comes from [the MultiWOZ inventory](https://raw.githubusercontent.com/budzianowski/multiwoz/master/db/hotel_db.json), SHA-256 `7f7d0fa564f6735b6a168a3ab72c7ca6f1180c49fa8a285bd9ebf7dac10e5e45`. Expanding a group into distinct row indices preserves all counts, unions and intersections for these queries. Indices within that expansion need not match the source order. The verifier tests each concrete constraint and accepts any value for an unrestricted field. Empty results are legal.
 * The frozen `timers.csv` contains every measured pilot repetition for the two reported policies, including execution position and block. These are durations in nanoseconds. The replay recomputes the sums of within-request medians in milliseconds from these observations. It does not remeasure historical timings. The validation loop tests canonical JSON, schema constraints and explicit price or area conflicts, independently of the separate inventory analysis.
 
+## Data attribution and third-party notices
+
+Sixian Zeng grants [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for the original measurements and compilations in the [ten replay inputs](../../SHA256SUMS.txt), limited to the rights the author can grant. These contributions include timings, computed scores, probability trees and numerical comparisons. When sharing them, credit Sixian Zeng, link to [this repository](https://github.com/tianmuliangfeng/limited-lookahead) and the license, and indicate any changes.
+
+Third-party rights in the underlying data, annotations and software remain with their respective holders.
+
+* **MultiWOZ.** The hotel inputs use [MultiWOZ 2.2](https://aclanthology.org/2020.nlp4convai-1.13/) by Zang et al. (2020). We mapped dialogue annotations to target indices and aggregated the hotel inventory by type, price and area. The [source repository](https://github.com/budzianowski/multiwoz/blob/master/LICENSE) carries the MIT notice, Copyright (c) 2019 Paweł Budzianowski.
+* **CLINC150.** The intent panel uses [An Evaluation Dataset for Intent Classification and Out-of-Scope Prediction](https://aclanthology.org/D19-1131/) by Larson et al. (2019), distributed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) at the [revision used here](https://github.com/clinc/oos-eval/blob/828f8093932c8fe6ca7936c3d2e52903b1c523de/LICENSE). We selected 60 requests, encoded labels as indices and stored the model probabilities without the request text.
+* **Model and runtime.** Scoring used [Qwen2.5-1.5B-Instruct GGUF](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/blob/main/LICENSE) (Apache-2.0) and [llama.cpp b11669](https://github.com/ggml-org/llama.cpp/blob/b11669/LICENSE) (MIT, Copyright (c) 2023-2026 The ggml authors). The Python bridge follows that release's C interface.
+
+The [MIT permission and warranty terms](../../LICENSE) also accompany the two upstream MIT copyright notices above.
+
 ## Outputs and checks
 
 For each request the CSV contains the following families of fields.
