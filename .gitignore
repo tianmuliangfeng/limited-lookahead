@@ -1,0 +1,30 @@
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Reconstructed figures and local replay outputs
+/source/
+/reproduction/empirical/*/
+/reproduction/empirical/*.csv
+!/reproduction/empirical/timers.csv
+
+# Local-only inputs, model files and fresh scores
+raw/
+runtime/
+*.gguf
+*.dll
+*.ttf
+*.part
+*.log
+new-edges.json
+/reproduction/development/*.json*
+/reproduction/development/*/
+*.zip
+*.pdf

@@ -1,0 +1,2 @@
+# Reference environment for CPU replay and paired bootstrap estimates.
+numpy==2.2.6
